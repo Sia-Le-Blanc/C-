@@ -1,0 +1,15 @@
+/Users/sia/Desktop/main/myStudy/Unity/UnityST/bin/Debug/net9.0/UnityST
+/Users/sia/Desktop/main/myStudy/Unity/UnityST/bin/Debug/net9.0/UnityST.deps.json
+/Users/sia/Desktop/main/myStudy/Unity/UnityST/bin/Debug/net9.0/UnityST.runtimeconfig.json
+/Users/sia/Desktop/main/myStudy/Unity/UnityST/bin/Debug/net9.0/UnityST.dll
+/Users/sia/Desktop/main/myStudy/Unity/UnityST/bin/Debug/net9.0/UnityST.pdb
+/Users/sia/Desktop/main/myStudy/Unity/UnityST/obj/Debug/net9.0/UnityST.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sia/Desktop/main/myStudy/Unity/UnityST/obj/Debug/net9.0/UnityST.AssemblyInfoInputs.cache
+/Users/sia/Desktop/main/myStudy/Unity/UnityST/obj/Debug/net9.0/UnityST.AssemblyInfo.cs
+/Users/sia/Desktop/main/myStudy/Unity/UnityST/obj/Debug/net9.0/UnityST.csproj.CoreCompileInputs.cache
+/Users/sia/Desktop/main/myStudy/Unity/UnityST/obj/Debug/net9.0/UnityST.sourcelink.json
+/Users/sia/Desktop/main/myStudy/Unity/UnityST/obj/Debug/net9.0/UnityST.dll
+/Users/sia/Desktop/main/myStudy/Unity/UnityST/obj/Debug/net9.0/refint/UnityST.dll
+/Users/sia/Desktop/main/myStudy/Unity/UnityST/obj/Debug/net9.0/UnityST.pdb
+/Users/sia/Desktop/main/myStudy/Unity/UnityST/obj/Debug/net9.0/UnityST.genruntimeconfig.cache
+/Users/sia/Desktop/main/myStudy/Unity/UnityST/obj/Debug/net9.0/ref/UnityST.dll
