@@ -1,0 +1,15 @@
+/Users/sia/Desktop/main/myStudy/Unity/03CodeStartAndReading/bin/Debug/net9.0/03CodeStartAndReading
+/Users/sia/Desktop/main/myStudy/Unity/03CodeStartAndReading/bin/Debug/net9.0/03CodeStartAndReading.deps.json
+/Users/sia/Desktop/main/myStudy/Unity/03CodeStartAndReading/bin/Debug/net9.0/03CodeStartAndReading.runtimeconfig.json
+/Users/sia/Desktop/main/myStudy/Unity/03CodeStartAndReading/bin/Debug/net9.0/03CodeStartAndReading.dll
+/Users/sia/Desktop/main/myStudy/Unity/03CodeStartAndReading/bin/Debug/net9.0/03CodeStartAndReading.pdb
+/Users/sia/Desktop/main/myStudy/Unity/03CodeStartAndReading/obj/Debug/net9.0/03CodeStartAndReading.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sia/Desktop/main/myStudy/Unity/03CodeStartAndReading/obj/Debug/net9.0/03CodeStartAndReading.AssemblyInfoInputs.cache
+/Users/sia/Desktop/main/myStudy/Unity/03CodeStartAndReading/obj/Debug/net9.0/03CodeStartAndReading.AssemblyInfo.cs
+/Users/sia/Desktop/main/myStudy/Unity/03CodeStartAndReading/obj/Debug/net9.0/03CodeStartAndReading.csproj.CoreCompileInputs.cache
+/Users/sia/Desktop/main/myStudy/Unity/03CodeStartAndReading/obj/Debug/net9.0/03CodeStartAndReading.sourcelink.json
+/Users/sia/Desktop/main/myStudy/Unity/03CodeStartAndReading/obj/Debug/net9.0/03CodeStartAndReading.dll
+/Users/sia/Desktop/main/myStudy/Unity/03CodeStartAndReading/obj/Debug/net9.0/refint/03CodeStartAndReading.dll
+/Users/sia/Desktop/main/myStudy/Unity/03CodeStartAndReading/obj/Debug/net9.0/03CodeStartAndReading.pdb
+/Users/sia/Desktop/main/myStudy/Unity/03CodeStartAndReading/obj/Debug/net9.0/03CodeStartAndReading.genruntimeconfig.cache
+/Users/sia/Desktop/main/myStudy/Unity/03CodeStartAndReading/obj/Debug/net9.0/ref/03CodeStartAndReading.dll
