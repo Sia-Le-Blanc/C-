@@ -5,6 +5,22 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
+
+// Remind
+// 객체지향 프로그래밍에서는
+// 가장 처음으로 해야할 일이
+// 내가 Rpg 뭘 만들고 싶다.
+// 그러기 위해 클래스를 선언한다.
+// class Dragon
+// {
+//      int At;
+//      int HP;
+//      void Damage()
+//      {
+//          hp = hp - 10
+//      }
+// }
+
 class Player
 { // -> 클래스의 내부
 

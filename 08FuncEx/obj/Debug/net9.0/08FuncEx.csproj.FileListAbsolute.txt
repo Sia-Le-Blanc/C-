@@ -1,0 +1,15 @@
+/Users/sia/Desktop/main/myStudy/Unity/08FuncEx/bin/Debug/net9.0/08FuncEx
+/Users/sia/Desktop/main/myStudy/Unity/08FuncEx/bin/Debug/net9.0/08FuncEx.deps.json
+/Users/sia/Desktop/main/myStudy/Unity/08FuncEx/bin/Debug/net9.0/08FuncEx.runtimeconfig.json
+/Users/sia/Desktop/main/myStudy/Unity/08FuncEx/bin/Debug/net9.0/08FuncEx.dll
+/Users/sia/Desktop/main/myStudy/Unity/08FuncEx/bin/Debug/net9.0/08FuncEx.pdb
+/Users/sia/Desktop/main/myStudy/Unity/08FuncEx/obj/Debug/net9.0/08FuncEx.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sia/Desktop/main/myStudy/Unity/08FuncEx/obj/Debug/net9.0/08FuncEx.AssemblyInfoInputs.cache
+/Users/sia/Desktop/main/myStudy/Unity/08FuncEx/obj/Debug/net9.0/08FuncEx.AssemblyInfo.cs
+/Users/sia/Desktop/main/myStudy/Unity/08FuncEx/obj/Debug/net9.0/08FuncEx.csproj.CoreCompileInputs.cache
+/Users/sia/Desktop/main/myStudy/Unity/08FuncEx/obj/Debug/net9.0/08FuncEx.sourcelink.json
+/Users/sia/Desktop/main/myStudy/Unity/08FuncEx/obj/Debug/net9.0/08FuncEx.dll
+/Users/sia/Desktop/main/myStudy/Unity/08FuncEx/obj/Debug/net9.0/refint/08FuncEx.dll
+/Users/sia/Desktop/main/myStudy/Unity/08FuncEx/obj/Debug/net9.0/08FuncEx.pdb
+/Users/sia/Desktop/main/myStudy/Unity/08FuncEx/obj/Debug/net9.0/08FuncEx.genruntimeconfig.cache
+/Users/sia/Desktop/main/myStudy/Unity/08FuncEx/obj/Debug/net9.0/ref/08FuncEx.dll
